@@ -15,7 +15,7 @@
 #define BG_PROCESSES 100                                // size of background process array
 
 // Program Name: smallsh.c
-// Author: Kristin Christensen
+// Author: KJ Christensen
 // This program implements a subset of common shell features. It supports three built-in
 // commands -- exit, status, and cd -- and uses fork() and exec() functions to handle all 
 // other commands. It supports input and output redirection and runs commands as either 
